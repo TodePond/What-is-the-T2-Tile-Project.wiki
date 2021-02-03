@@ -1,5 +1,5 @@
-# INTRO: What is the T2Tile Project?
-It is: An attempt to build an indefinitely-scalable computer.
+# INTRO: What is the T2 Tile Project?
+It is: An attempt to build an indefinitely-scalable computer. (should this be made simpler? should this be made less simple?)
 
 # PART ONE: WHAT DOES THAT MEAN?
 - define indefinitely scalable.
