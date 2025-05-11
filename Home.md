@@ -17,3 +17,7 @@ It is: An attempt to build an indefinitely-scalable computer. (should this be ma
 - reveal the t2tile and grid!
 - touch upon ulam?
 - touch upon SPLAT?
+
+----
+
+Watch the show @ https://www.youtube.com/@T2TileProject
